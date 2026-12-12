@@ -16,6 +16,7 @@ add_library(vasyoogle_storage
     src/storage/file_storage.cpp
 )
 target_include_directories(vasyoogle_storage PUBLIC include)
+target_link_libraries(vasyoogle_storage PUBLIC Threads::Threads)
 
 add_library(vasyoogle_logging
     src/logging/logger.cpp

@@ -91,8 +91,8 @@ private:
 };
 
 std::vector<std::uint8_t> MakeNamePayload(const std::string& name) {
-    if (name.empty() || name.size() > std::numeric_limits<std::uint16_t>::max()) {
-        throw std::runtime_error("Remote file name has an invalid length");
+    if (name.empty() || name.size() > 255) {
+        throw std::runtime_error("Remote file name must contain 1 to 255 bytes");
     }
     std::vector<std::uint8_t> payload;
     vasyoogle::protocol::AppendUint16(
