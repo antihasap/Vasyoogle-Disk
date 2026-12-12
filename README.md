@@ -91,3 +91,12 @@ docs/                  требования, архитектура, тест-п
 ## Командная работа
 
 Предлагаемое разделение на шесть веток и правила интеграции описаны в `docs/team_work.md`. Общие интерфейсы и CMake принадлежат интеграционной ветке `main`; участники разрабатывают свои модули в отдельных feature-ветках.
+
+## Git history
+
+The repository history contains `main` and six feature branches: `feature/protocol`, `feature/storage`, `feature/server`, `feature/client`, `feature/logging`, and `feature/qa-docs`. After cloning the Git bundle, inspect them with:
+
+```bash
+git branch --all
+git log --graph --oneline --all
+```
